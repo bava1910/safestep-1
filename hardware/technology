@@ -1,0 +1,9 @@
+Technologies Used
+MPU6050 (Accelerometer + Gyroscope)
+Arduino Nano
+GSM Module (SMS alerts)
+GPS Module (Location)
+Vibration Motor + SOS Button
+Software
+Arduino IDE (Embedded C)
+Threshold-based fall detection logic
